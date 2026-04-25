@@ -1,141 +1,87 @@
-# FightIQ - AI Powered MMA Fighter Analytics Platform
+# FightIQ
 
-The premium MMA analytics platform for serious fight fans. Real-time fighter statistics, advanced analytics, and expert insights for UFC, ONE Championship, and more.
+## 1. Project Title
+FightIQ - AI-powered MMA analytics web app
 
-## 🥊 Features
+## 2. Short Description
+FightIQ is a web application for exploring MMA fighters, events, rankings, and head-to-head comparisons in a clean analytics-style interface.
+The current version is built with mock data and is focused on frontend product quality, UI architecture, and typed data modeling.
 
-- **Elite Fighter Database**: Browse 10+ real MMA fighters with complete statistics
-- **AI-Powered Analytics**: Advanced fighter metrics including win percentage, promotion tracking, and style analysis
-- **MMA Divisions**: Filter fighters by weight class (Flyweight to Heavyweight)
-- **Live Events**: Track upcoming and completed combat events from top promotions
-- **Match Records**: Comprehensive matchup history with results and performance data
-- **Premium Dark Dashboard**: Sports analytics aesthetic inspired by UFC and ESPN
-- **Real-Time Stats**: Fighter ratings, records, and promotional information
-- **Fully Responsive**: Mobile-optimized interface for all devices
+## 3. Current Features
+- Browse fighters with search and combined filters (promotion + division)
+- View fighter detail pages with records and key stats
+- Compare two fighters side-by-side using core performance metrics
+- View rankings pages for UFC and ONE Championship with tab filters
+- Explore events and match records through dedicated pages
+- Responsive layout with reusable UI components and image fallbacks
 
-## 🥋 Included Real Fighters
+## 4. Tech Stack
+- Next.js (App Router)
+- TypeScript
+- Tailwind CSS
+- React
+- Mock data files for fighters, events, matches, and rankings
 
-- Islam Makhachev (UFC Lightweight)
-- Jon Jones (UFC Heavyweight)
-- Sean O'Malley (UFC Bantamweight)
-- Alex Pereira (UFC Middleweight)
-- Demetrious Johnson (ONE Championship Flyweight)
-- Rodtang Jitmuangnon (ONE Championship Lightweight)
-- Anatoly Malykhin (ONE Championship Heavyweight)
-- Ilia Topuria (UFC Featherweight)
-- Kamaru Usman (UFC Welterweight)
-- Jiri Prochazka (UFC Light Heavyweight)
+## 5. Screenshots
+> Add screenshots after UI polishing and final pass.
 
-## 🛠️ Tech Stack
+- Home page: `docs/screenshots/home.png` (placeholder)
+- Fighters page: `docs/screenshots/fighters.png` (placeholder)
+- Compare page: `docs/screenshots/compare.png` (placeholder)
+- Rankings page: `docs/screenshots/rankings.png` (placeholder)
 
-- **Framework**: Next.js 14+ (App Router with Turbopack)
-- **Language**: TypeScript 5+ (strict mode)
-- **Styling**: Tailwind CSS 3.4+
-- **UI Components**: Custom React components with premium styling
-- **Images**: High-quality placeholder URLs for fighter headshots
+## 6. Current Status
+FightIQ is currently in active development.
 
-## 🚀 Getting Started
+- Data source: **Mock data only**
+- Backend: Not connected yet
+- AI integration: Not connected yet
 
-### Development
+Planned next integrations:
+- Supabase (database + backend workflows)
+- OpenAI (analytics summaries, matchup insights, and future prediction workflows)
 
+## 7. Roadmap
+- [x] Core multi-page frontend (fighters, events, matches)
+- [x] Fighter search and filter experience
+- [x] Compare page UI with key stat rows
+- [x] Rankings page UI with UFC/ONE tabs
+- [ ] Supabase schema and API integration
+- [ ] Authentication and user profiles
+- [ ] OpenAI-powered insight generation
+- [ ] Historical trends and richer visual analytics
+
+## 8. How to Run Locally
 ```bash
-# Start development server at http://localhost:3000
+# 1) Install dependencies
+npm install
+
+# 2) Start dev server
 npm run dev
-```
 
-### Building
-
-```bash
-# Create production build
+# 3) Optional checks
+npm run lint
 npm run build
-
-# Start production server
-npm start
 ```
 
-## 📄 Pages
+Then open `http://localhost:3000`.
 
-- **Home** (`/`): Hero section with top fighters and upcoming events
-- **Fighters** (`/fighters`): Browse all fighters with division filtering
-- **Fighter Detail** (`/fighters/[id]`): Complete fighter profile with stats and match history
-- **Events** (`/events`): Filter events by status (Upcoming/Live/Completed)
-- **Event Detail** (`/events/[id]`): Event details with all matchups
-- **Matches** (`/matches`): Table view of all match records with results
+## 9. What I Learned
+- How to structure a typed frontend project for scale using Next.js App Router
+- How to design reusable components that keep UI consistent across pages
+- How to build search/filter UX that combines multiple criteria cleanly
+- How to keep development moving with realistic mock data before backend integration
+- How to improve reliability/performance using local image assets and fallback handling
 
-## 🔌 API Endpoints
+## 10. Future Plans
+- Connect real data with Supabase
+- Add OpenAI-powered fighter and matchup analysis
+- Introduce user accounts, favorites, and custom watchlists
+- Add deeper statistics, trend views, and event timeline insights
+- Deploy with a production-ready data pipeline and monitoring
 
-- `GET /api/fighters` - Get all fighters with stats
-- `GET /api/events` - Get all events
-- `GET /api/matches` - Get all match records
+## 11. Author
+**Krish Karki**
 
-## 🧩 Components
-
-### FighterCard
-Premium card component showing:
-- Fighter image with hover zoom
-- Name and nickname
-- Promotion badge (UFC/ONE Championship)
-- Division badge
-- Rating (★)
-- Win percentage
-- Record (W-L-D)
-- Fighting style
-
-### EventCard
-Event display with:
-- Event image
-- Event name and location
-- Date
-- Match count
-- Status badge
-
-### Navigation
-Gradient navigation bar with active route indicators
-
-### Footer
-Professional footer with links and copyright
-
-## 🎨 Design System
-
-### Colors
-- **Primary**: Red (#dc2626)
-- **Dark Background**: Slate (#0f172a)
-- **Accents**: Blue, Green, Purple, Cyan
-
-### Features
-- Gradient backgrounds
-- Dark premium aesthetic
-- Hover animations
-- Responsive design
-
-## 📊 Supported MMA Divisions
-
-Flyweight • Bantamweight • Featherweight • Lightweight • Welterweight • Middleweight • Light Heavyweight • Heavyweight
-
-## 🏢 Promotions
-
-UFC • ONE Championship • Bellator • PFL
-
-## 🚀 Future Enhancements
-
-- Real MMA API integration
-- User authentication
-- Match predictions with AI
-- Betting odds integration
-- Fighter comparison
-- Real-time event updates
-- Social features
-
-## 📝 Notes
-
-- All components use TypeScript strict mode
-- Fully responsive mobile design
-- Optimized image loading
-- Dynamic routing for detail pages
-- Easy backend integration with mock data
-
----
-
-**FightIQ** - AI Powered MMA Fighter Analytics ⚡
-
-Built with Next.js, React, TypeScript, and Tailwind CSS
+- GitHub: [Add your GitHub profile link]
+- LinkedIn: [Add your LinkedIn profile link]
