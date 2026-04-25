@@ -1,0 +1,22 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="55%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#ef4444"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect x="120" y="120" width="1360" height="660" rx="28" fill="#1f2937" opacity="0.55"/>
+  <rect x="180" y="180" width="1240" height="540" rx="18" fill="#0f172a" opacity="0.8"/>
+  <rect x="200" y="200" width="1200" height="500" rx="14" stroke="url(#ring)" stroke-width="6" opacity="0.9"/>
+  <rect x="230" y="730" width="520" height="20" rx="10" fill="#475569"/>
+  <rect x="230" y="770" width="340" height="20" rx="10" fill="#334155"/>
+  <text x="800" y="495" text-anchor="middle" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="62" font-weight="700">
+    Event Placeholder
+  </text>
+</svg>
