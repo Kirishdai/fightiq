@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
-import { events } from '@/data/events';
+import { getEvents } from '@/app/lib/getEvents';
 
 export async function GET() {
+  const events = await getEvents();
   return NextResponse.json(events);
 }
